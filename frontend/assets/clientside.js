@@ -13,7 +13,7 @@ window.dash_clientside = Object.assign({}, window.dash_clientside, {
             }
 
             // Provide visual feedback (optional: could toggle a class on the button via another callback, 
-            // but for now let's rely on browser permission indicators)
+            
             var btn = document.getElementById("mic-btn");
             if (btn) btn.classList.add("listening");
 
